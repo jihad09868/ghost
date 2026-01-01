@@ -1,0 +1,5 @@
+{
+  "name": "GhostShell",
+  "description": "An anonymous, terminal-styled chat application with a dark web aesthetic. Features real-time messaging via Firebase Firestore and auto-deletion of old logs.",
+  "requestFramePermissions": []
+}
